@@ -713,6 +713,128 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
     ],
   },
+  pleat: {
+    ko: [
+      {
+        heading: '1. 수집하지 않는 정보',
+        content: '하루접기에는 회원가입이 없고, KokomaSoft가 운영하는 서버로 보내는 정보도 없습니다. KokomaSoft는 이용자의 이름, 이메일, 연락처, 놀이 기록을 수집하거나 보관하지 않습니다. 광고와 결제는 아래의 회사가 처리합니다.',
+      },
+      {
+        heading: '2. 휴대폰에 저장되는 정보',
+        content: '완성한 종이, 걸린 시간, 힌트 개수, 설정, 구매 여부는 휴대폰에 저장됩니다. 휴대폰의 백업 기능을 켜 두었다면 이용자의 Google 또는 Apple 계정 백업에 포함될 수 있습니다. 앱을 지우면 휴대폰에 저장된 정보도 삭제됩니다.',
+      },
+      {
+        heading: '3. 광고 (Google AdMob)',
+        content: '광고는 힌트나 연습 도안을 받으려고 이용자가 직접 고를 때만 나옵니다. 다만 광고를 미리 준비하기 위해, 광고 제거나 Plus를 구매하지 않은 이용자의 앱은 실행할 때 Google에 광고를 요청합니다. 이때 Google은 광고 ID 등 기기 식별자, IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고를 보거나 누른 기록, 기기 종류와 운영체제, 앱 성능과 오류 정보를 수집할 수 있습니다. 이 정보는 광고 제공, 효과 측정과 분석, 부정 이용 방지에 쓰이며 한국 밖에 있는 Google 서버에서 처리될 수 있습니다. 보관 기간과 처리 방식은 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.',
+      },
+      {
+        heading: '4. 결제 (Google Play, App Store)',
+        content: '결제는 Google 또는 Apple이 처리합니다. 앱은 어떤 상품을 가지고 있는지만 확인하며, 카드 번호 같은 결제 정보는 받지 않습니다.',
+      },
+      {
+        heading: '5. 이용자의 선택',
+        content: 'Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. iPhone과 iPad에서 하루접기는 다른 회사의 앱과 웹사이트에 걸친 추적 권한을 요청하지 않습니다. 유럽경제지역, 영국, 스위스에서는 앱 설정의 광고 개인정보 설정에서 동의를 바꿀 수 있습니다. 광고 제거나 Plus를 구매하면 앱은 광고를 요청하지 않습니다.',
+      },
+      {
+        heading: '6. 어린이',
+        content: '하루접기는 만 14세 미만 어린이를 대상으로 만든 앱이 아니며, 어린이의 개인정보를 알면서 수집하지 않습니다.',
+      },
+      {
+        heading: '7. 변경',
+        content: '앱의 기능이나 정보 처리 방식이 바뀌면 이 페이지의 내용과 최종 수정일을 고칩니다.',
+      },
+    ],
+    en: [
+      {
+        heading: '1. What we do not collect',
+        content: 'Pleat has no accounts and sends nothing to servers run by KokomaSoft. We do not collect or keep your name, email, contact details or game records. Ads and payments are handled by the companies below.',
+      },
+      {
+        heading: '2. What is stored on your phone',
+        content: 'Finished sheets, times, hints, settings and what you have bought are stored on your phone. If your phone’s backup is turned on, they may be part of your own Google or Apple backup. Deleting the app deletes what is stored on the phone.',
+      },
+      {
+        heading: '3. Ads (Google AdMob)',
+        content: 'An ad plays only when you choose to watch one for hints or practice sheets. So that one is ready, the app asks Google for an ad when it starts, unless you have bought Remove ads or Plus. Google may then collect device identifiers such as the advertising ID, your IP address and an approximate location estimated from it, which ads you saw or tapped, your device type and operating system, and app performance and crash information. It is used to provide ads, to measure and analyze them, and to prevent fraud, and may be processed outside your country. How long it is kept and how it is handled is set out in the Google Privacy Policy (https://policies.google.com/privacy).',
+      },
+      {
+        heading: '4. Payments (Google Play, App Store)',
+        content: 'Google or Apple handles payment. The app only checks which products you own and never receives payment details such as your card number.',
+      },
+      {
+        heading: '5. Your choices',
+        content: 'On Android you can reset or delete the advertising ID in your device settings. On iPhone and iPad, Pleat does not ask to track you across other companies’ apps and websites. In the EEA, the UK and Switzerland you can change your consent under Ad privacy choices in the app’s settings. Once you have bought Remove ads or Plus, the app no longer requests ads.',
+      },
+      {
+        heading: '6. Children',
+        content: 'Pleat is not directed to children under 13 (under 14 in Korea), and we do not knowingly collect their personal information.',
+      },
+      {
+        heading: '7. Changes',
+        content: 'If the app’s features or the way information is handled change, we will update this page and the date above.',
+      },
+    ],
+    zh: [
+      {
+        heading: '1. 我们不收集的信息',
+        content: 'Pleat 没有账号，也不会向 KokomaSoft 运营的服务器发送任何信息。我们不收集或保存您的姓名、电子邮箱、联系方式或游戏记录。广告和付款由下述公司处理。',
+      },
+      {
+        heading: '2. 保存在手机上的信息',
+        content: '已完成的折纸、用时、提示数量、设置和购买状态保存在您的手机上。如果您开启了手机备份，这些信息可能包含在您自己的 Google 或 Apple 备份中。删除应用后，手机上保存的信息也会被删除。',
+      },
+      {
+        heading: '3. 广告（Google AdMob）',
+        content: '只有当您为了获得提示或练习图样而主动选择时，才会播放广告。为了提前准备广告，如果您没有购买“移除广告”或 Plus，应用会在启动时向 Google 请求广告。此时 Google 可能会收集广告 ID 等设备标识符、IP 地址及据此推测的大致位置、您观看或点击广告的记录、设备类型与操作系统，以及应用性能和崩溃信息。这些信息用于提供广告、衡量与分析效果以及防止欺诈，并可能在您所在国家或地区以外处理。保存期限和处理方式以 Google 隐私政策（https://policies.google.com/privacy）为准。',
+      },
+      {
+        heading: '4. 付款（Google Play、App Store）',
+        content: '付款由 Google 或 Apple 处理。应用只会确认您拥有哪些商品，不会接收银行卡号等付款信息。',
+      },
+      {
+        heading: '5. 您的选择',
+        content: '在 Android 上，您可以在设备设置中重置或删除广告 ID。在 iPhone 和 iPad 上，Pleat 不会请求跨其他公司的应用和网站跟踪您。在欧洲经济区、英国和瑞士，您可以在应用设置的广告隐私选项中更改同意。购买“移除广告”或 Plus 后，应用不再请求广告。',
+      },
+      {
+        heading: '6. 儿童',
+        content: 'Pleat 并非面向 13 岁以下（韩国为 14 岁以下）儿童的应用，我们不会在知情的情况下收集儿童的个人信息。',
+      },
+      {
+        heading: '7. 变更',
+        content: '如果应用功能或信息处理方式发生变化，我们会更新本页面内容和最后更新日期。',
+      },
+    ],
+    ja: [
+      {
+        heading: '1. 収集しない情報',
+        content: 'Pleatにはアカウントがなく、KokomaSoftが運営するサーバーに情報を送信することもありません。氏名、メールアドレス、連絡先、プレイ記録を収集・保管しません。広告と決済は以下の会社が処理します。',
+      },
+      {
+        heading: '2. 端末に保存される情報',
+        content: '完成した折り紙、かかった時間、ヒントの数、設定、購入状況は端末に保存されます。端末のバックアップを有効にしている場合、ご自身のGoogleまたはAppleアカウントのバックアップに含まれることがあります。アプリを削除すると、端末に保存された情報も削除されます。',
+      },
+      {
+        heading: '3. 広告（Google AdMob）',
+        content: '広告は、ヒントや練習用の図案を受け取るためにご自身で選んだときだけ再生されます。広告を事前に準備するため、広告の削除またはPlusを購入していない場合、アプリは起動時にGoogleへ広告をリクエストします。その際Googleは、広告IDなどの端末識別子、IPアドレスとそこから推定されるおおよその位置、広告の視聴やタップの記録、端末の種類とOS、アプリのパフォーマンスとクラッシュ情報を収集することがあります。これらは広告の提供、効果の測定と分析、不正利用の防止に使われ、お住まいの国の外で処理されることがあります。保管期間と取り扱いはGoogleのプライバシーポリシー（https://policies.google.com/privacy）に従います。',
+      },
+      {
+        heading: '4. 決済（Google Play、App Store）',
+        content: '決済はGoogleまたはAppleが処理します。アプリは購入済みの商品を確認するだけで、カード番号などの決済情報は受け取りません。',
+      },
+      {
+        heading: '5. ご自身でできること',
+        content: 'Androidでは端末の設定で広告IDをリセットまたは削除できます。iPhoneとiPadで、Pleatは他社のアプリやウェブサイトをまたぐトラッキングの許可を求めません。欧州経済領域、英国、スイスでは、アプリの設定にある広告のプライバシー設定で同意を変更できます。広告の削除またはPlusを購入すると、アプリは広告をリクエストしません。',
+      },
+      {
+        heading: '6. お子様',
+        content: 'Pleatは13歳未満（韓国では14歳未満）のお子様を対象としたアプリではなく、お子様の個人情報を故意に収集することはありません。',
+      },
+      {
+        heading: '7. 変更',
+        content: 'アプリの機能や情報の取り扱いが変わる場合は、このページの内容と最終更新日を更新します。',
+      },
+    ],
+  },
 };
 
 export const appPrivacyLastUpdated: Partial<Record<string, Record<Lang, string>>> = {
@@ -745,5 +867,11 @@ export const appPrivacyLastUpdated: Partial<Record<string, Record<Lang, string>>
     en: 'Last updated: May 23, 2026',
     zh: '最后更新：2026年5月23日',
     ja: '最終更新日：2026年5月23日',
+  },
+  pleat: {
+    ko: '최종 수정일: 2027년 1월 1일',
+    en: 'Last updated: January 1, 2027',
+    zh: '最后更新：2027年1月1日',
+    ja: '最終更新日：2027年1月1日',
   },
 };

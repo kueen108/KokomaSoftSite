@@ -1,0 +1,18 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import PrivacyPolicy from '../../../components/PrivacyPolicy.astro';
+import { privacyAlternates, privacyDescription, privacyTitle } from '../../../lib/seo';
+
+const appId = 'pleat';
+const appName = '하루접기';
+---
+<Layout
+  lang="ko"
+  title={privacyTitle(appName, 'ko')}
+  description={privacyDescription(appName, 'ko')}
+  canonicalPath="/ko/privacy/pleat/"
+  alternates={privacyAlternates(appId)}
+  xDefaultPath="/ko/privacy/pleat/"
+>
+  <PrivacyPolicy lang="ko" appName={appName} appId={appId} />
+</Layout>
