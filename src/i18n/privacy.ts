@@ -725,7 +725,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 광고 (Google AdMob)',
-        content: '광고는 힌트나 연습 도안을 받으려고 이용자가 직접 고를 때만 나옵니다. 다만 광고를 미리 준비하기 위해, 광고 제거나 Plus를 구매하지 않은 이용자의 앱은 실행할 때 Google에 광고를 요청합니다. 이때 Google은 광고 ID 등 기기 식별자, IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고를 보거나 누른 기록, 기기 종류와 운영체제, 앱 성능과 오류 정보를 수집할 수 있습니다. 이 정보는 광고 제공, 효과 측정과 분석, 부정 이용 방지에 쓰이며 한국 밖에 있는 Google 서버에서 처리될 수 있습니다. 보관 기간과 처리 방식은 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.',
+        content: '광고는 힌트나 연습 도안을 받으려고 이용자가 직접 고를 때만 나옵니다. 다만 광고를 미리 준비하기 위해, 광고 제거나 Plus를 구매하지 않은 이용자의 앱은 실행할 때 Google에 광고를 요청합니다. iPhone과 iPad에서는 추적 허용 여부에 답하기 전까지 광고를 요청하지 않습니다. 이때 Google은 광고 ID 등 기기 식별자, IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고를 보거나 누른 기록, 기기 종류와 운영체제, 앱 성능과 오류 정보를 수집할 수 있습니다. 이 정보는 광고 제공, 효과 측정과 분석, 부정 이용 방지에 쓰이며 한국 밖에 있는 Google 서버에서 처리될 수 있습니다. 보관 기간과 처리 방식은 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.',
       },
       {
         heading: '4. 결제 (Google Play, App Store)',
@@ -733,7 +733,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. 이용자의 선택',
-        content: 'Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. iPhone과 iPad에서 하루접기는 다른 회사의 앱과 웹사이트에 걸친 추적 권한을 요청하지 않습니다. 유럽경제지역, 영국, 스위스에서는 앱 설정의 광고 개인정보 설정에서 동의를 바꿀 수 있습니다. 광고 제거나 Plus를 구매하면 앱은 광고를 요청하지 않습니다.',
+        content: 'Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. iPhone과 iPad에서는 광고를 처음 보려고 할 때 추적 허용 여부를 묻습니다. 허용하지 않아도 광고 보상은 똑같이 받을 수 있고, 기기의 설정 > 개인정보 보호 및 보안 > 추적에서 언제든 바꿀 수 있습니다. 유럽경제지역, 영국, 스위스에서는 앱 설정의 광고 개인정보 설정에서 동의를 바꿀 수 있습니다. 광고 제거나 Plus를 구매하면 앱은 광고를 요청하지 않습니다.',
       },
       {
         heading: '6. 어린이',
@@ -755,7 +755,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. Ads (Google AdMob)',
-        content: 'An ad plays only when you choose to watch one for hints or practice sheets. So that one is ready, the app asks Google for an ad when it starts, unless you have bought Remove ads or Plus. Google may then collect device identifiers such as the advertising ID, your IP address and an approximate location estimated from it, which ads you saw or tapped, your device type and operating system, and app performance and crash information. It is used to provide ads, to measure and analyze them, and to prevent fraud, and may be processed outside your country. How long it is kept and how it is handled is set out in the Google Privacy Policy (https://policies.google.com/privacy).',
+        content: 'An ad plays only when you choose to watch one for hints or practice sheets. So that one is ready, the app asks Google for an ad when it starts, unless you have bought Remove ads or Plus. On iPhone and iPad it does not do so until you have answered the tracking question. Google may then collect device identifiers such as the advertising ID, your IP address and an approximate location estimated from it, which ads you saw or tapped, your device type and operating system, and app performance and crash information. It is used to provide ads, to measure and analyze them, and to prevent fraud, and may be processed outside your country. How long it is kept and how it is handled is set out in the Google Privacy Policy (https://policies.google.com/privacy).',
       },
       {
         heading: '4. Payments (Google Play, App Store)',
@@ -763,7 +763,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. Your choices',
-        content: 'On Android you can reset or delete the advertising ID in your device settings. On iPhone and iPad, Pleat does not ask to track you across other companies’ apps and websites. In the EEA, the UK and Switzerland you can change your consent under Ad privacy choices in the app’s settings. Once you have bought Remove ads or Plus, the app no longer requests ads.',
+        content: 'On Android you can reset or delete the advertising ID in your device settings. On iPhone and iPad, Pleat asks whether you allow tracking the first time you choose to watch an ad. You get the same rewards either way, and you can change your answer at any time in Settings > Privacy & Security > Tracking. In the EEA, the UK and Switzerland you can change your consent under Ad privacy choices in the app’s settings. Once you have bought Remove ads or Plus, the app no longer requests ads.',
       },
       {
         heading: '6. Children',
@@ -785,7 +785,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 广告（Google AdMob）',
-        content: '只有当您为了获得提示或练习图样而主动选择时，才会播放广告。为了提前准备广告，如果您没有购买“移除广告”或 Plus，应用会在启动时向 Google 请求广告。此时 Google 可能会收集广告 ID 等设备标识符、IP 地址及据此推测的大致位置、您观看或点击广告的记录、设备类型与操作系统，以及应用性能和崩溃信息。这些信息用于提供广告、衡量与分析效果以及防止欺诈，并可能在您所在国家或地区以外处理。保存期限和处理方式以 Google 隐私政策（https://policies.google.com/privacy）为准。',
+        content: '只有当您为了获得提示或练习图样而主动选择时，才会播放广告。为了提前准备广告，如果您没有购买“移除广告”或 Plus，应用会在启动时向 Google 请求广告。在 iPhone 和 iPad 上，在您回答是否允许跟踪之前不会请求广告。此时 Google 可能会收集广告 ID 等设备标识符、IP 地址及据此推测的大致位置、您观看或点击广告的记录、设备类型与操作系统，以及应用性能和崩溃信息。这些信息用于提供广告、衡量与分析效果以及防止欺诈，并可能在您所在国家或地区以外处理。保存期限和处理方式以 Google 隐私政策（https://policies.google.com/privacy）为准。',
       },
       {
         heading: '4. 付款（Google Play、App Store）',
@@ -793,7 +793,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. 您的选择',
-        content: '在 Android 上，您可以在设备设置中重置或删除广告 ID。在 iPhone 和 iPad 上，Pleat 不会请求跨其他公司的应用和网站跟踪您。在欧洲经济区、英国和瑞士，您可以在应用设置的广告隐私选项中更改同意。购买“移除广告”或 Plus 后，应用不再请求广告。',
+        content: '在 Android 上，您可以在设备设置中重置或删除广告 ID。在 iPhone 和 iPad 上，当您第一次选择观看广告时，Pleat 会询问是否允许跟踪。无论是否允许，您都能获得相同的奖励，并可随时在“设置 > 隐私与安全性 > 跟踪”中更改。在欧洲经济区、英国和瑞士，您可以在应用设置的广告隐私选项中更改同意。购买“移除广告”或 Plus 后，应用不再请求广告。',
       },
       {
         heading: '6. 儿童',
@@ -815,7 +815,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 広告（Google AdMob）',
-        content: '広告は、ヒントや練習用の図案を受け取るためにご自身で選んだときだけ再生されます。広告を事前に準備するため、広告の削除またはPlusを購入していない場合、アプリは起動時にGoogleへ広告をリクエストします。その際Googleは、広告IDなどの端末識別子、IPアドレスとそこから推定されるおおよその位置、広告の視聴やタップの記録、端末の種類とOS、アプリのパフォーマンスとクラッシュ情報を収集することがあります。これらは広告の提供、効果の測定と分析、不正利用の防止に使われ、お住まいの国の外で処理されることがあります。保管期間と取り扱いはGoogleのプライバシーポリシー（https://policies.google.com/privacy）に従います。',
+        content: '広告は、ヒントや練習用の図案を受け取るためにご自身で選んだときだけ再生されます。広告を事前に準備するため、広告の削除またはPlusを購入していない場合、アプリは起動時にGoogleへ広告をリクエストします。iPhoneとiPadでは、トラッキングの許可について回答するまで広告をリクエストしません。その際Googleは、広告IDなどの端末識別子、IPアドレスとそこから推定されるおおよその位置、広告の視聴やタップの記録、端末の種類とOS、アプリのパフォーマンスとクラッシュ情報を収集することがあります。これらは広告の提供、効果の測定と分析、不正利用の防止に使われ、お住まいの国の外で処理されることがあります。保管期間と取り扱いはGoogleのプライバシーポリシー（https://policies.google.com/privacy）に従います。',
       },
       {
         heading: '4. 決済（Google Play、App Store）',
@@ -823,7 +823,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. ご自身でできること',
-        content: 'Androidでは端末の設定で広告IDをリセットまたは削除できます。iPhoneとiPadで、Pleatは他社のアプリやウェブサイトをまたぐトラッキングの許可を求めません。欧州経済領域、英国、スイスでは、アプリの設定にある広告のプライバシー設定で同意を変更できます。広告の削除またはPlusを購入すると、アプリは広告をリクエストしません。',
+        content: 'Androidでは端末の設定で広告IDをリセットまたは削除できます。iPhoneとiPadでは、初めて広告を見ることを選んだときに、トラッキングを許可するかどうかをお尋ねします。許可しなくても同じ報酬を受け取れ、「設定 > プライバシーとセキュリティ > トラッキング」でいつでも変更できます。欧州経済領域、英国、スイスでは、アプリの設定にある広告のプライバシー設定で同意を変更できます。広告の削除またはPlusを購入すると、アプリは広告をリクエストしません。',
       },
       {
         heading: '6. お子様',
@@ -869,9 +869,9 @@ export const appPrivacyLastUpdated: Partial<Record<string, Record<Lang, string>>
     ja: '最終更新日：2026年5月23日',
   },
   pleat: {
-    ko: '최종 수정일: 2027년 1월 1일',
-    en: 'Last updated: January 1, 2027',
-    zh: '最后更新：2027年1月1日',
-    ja: '最終更新日：2027年1月1日',
+    ko: '최종 수정일: 2027년 1월 2일',
+    en: 'Last updated: January 2, 2027',
+    zh: '最后更新：2027年1月2日',
+    ja: '最終更新日：2027年1月2日',
   },
 };
