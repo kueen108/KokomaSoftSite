@@ -473,7 +473,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. 보관 및 삭제',
-        content: '식단 기록, 사진, 물과 체중 기록, 설정은 기본적으로 사용자의 기기 안에 저장됩니다. 사용자는 앱 내 삭제 기능으로 식단 기록을 삭제하고 물과 체중 기록을 수정할 수 있으며, Android 설정에서 앱 데이터를 삭제하거나 앱을 제거하면 로컬에 저장된 데이터가 삭제됩니다. 원격 AI 처리 데이터와 광고 관련 데이터 처리에 관한 문의는 kokomasoft@gmail.com으로 접수할 수 있습니다.',
+        content: '식단 기록, 사진, 물과 체중 기록, 설정은 기본적으로 사용자의 기기 안에 저장됩니다. 사용자는 앱 내 삭제 기능으로 식단 기록을 삭제하고 물과 체중 기록을 수정할 수 있으며, Android 설정에서 앱 데이터를 삭제하거나 앱을 제거하면 로컬에 저장된 데이터가 삭제됩니다. 사용자가 Google 또는 iCloud 백업을 켠 경우 앱 데이터가 사용자 본인의 백업에 포함될 수 있습니다. 개발자는 이 백업에 접근할 수 없습니다. 원격 AI 처리 데이터와 광고 관련 데이터 처리에 관한 문의는 kokomasoft@gmail.com으로 접수할 수 있습니다.',
       },
       {
         heading: '6. 보안',
@@ -507,7 +507,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. Retention and Deletion',
-        content: 'Meal records, photos, water and weight records, and settings are stored locally on your device by default. You can delete meal records and edit water and weight records in the app. Local data is deleted when you clear the app data in Android settings or uninstall the app. For questions about remote AI processing data or ad-related data processing, contact kokomasoft@gmail.com.',
+        content: 'Meal records, photos, water and weight records, and settings are stored locally on your device by default. You can delete meal records and edit water and weight records in the app. Local data is deleted when you clear the app data in Android settings or uninstall the app. If you have turned on Google or iCloud backup, app data may be included in your own backup. The developer cannot access this backup. For questions about remote AI processing data or ad-related data processing, contact kokomasoft@gmail.com.',
       },
       {
         heading: '6. Security',
@@ -541,7 +541,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. 保存與刪除',
-        content: '飲食紀錄、照片、飲水與體重紀錄以及設定預設會儲存在你的裝置內。你可以在 App 內刪除飲食紀錄，並修改飲水與體重紀錄。透過 Android 設定清除 App 資料或解除安裝 App 時，本機資料會被刪除。關於遠端 AI 處理資料或廣告相關資料處理的問題，請聯絡 kokomasoft@gmail.com。',
+        content: '飲食紀錄、照片、飲水與體重紀錄以及設定預設會儲存在你的裝置內。你可以在 App 內刪除飲食紀錄，並修改飲水與體重紀錄。透過 Android 設定清除 App 資料或解除安裝 App 時，本機資料會被刪除。若你已開啟 Google 或 iCloud 備份，App 資料可能會包含在你自己的備份中。開發者無法存取此備份。關於遠端 AI 處理資料或廣告相關資料處理的問題，請聯絡 kokomasoft@gmail.com。',
       },
       {
         heading: '6. 安全性',
@@ -575,7 +575,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '5. 保持と削除',
-        content: '食事記録、写真、水分と体重の記録、設定は原則としてユーザーの端末内に保存されます。ユーザーはアプリ内の削除機能で食事記録を削除し、水分と体重の記録を修正できます。Android 設定でアプリデータを削除する、またはアプリをアンインストールすると、ローカルに保存されたデータは削除されます。リモートAI処理データまたは広告関連データの処理に関するお問い合わせは kokomasoft@gmail.com までご連絡ください。',
+        content: '食事記録、写真、水分と体重の記録、設定は原則としてユーザーの端末内に保存されます。ユーザーはアプリ内の削除機能で食事記録を削除し、水分と体重の記録を修正できます。Android 設定でアプリデータを削除する、またはアプリをアンインストールすると、ローカルに保存されたデータは削除されます。ユーザーが Google または iCloud のバックアップを有効にしている場合、アプリのデータがユーザー自身のバックアップに含まれることがあります。開発者がこのバックアップにアクセスすることはできません。リモートAI処理データまたは広告関連データの処理に関するお問い合わせは kokomasoft@gmail.com までご連絡ください。',
       },
       {
         heading: '6. セキュリティ',
