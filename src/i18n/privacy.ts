@@ -213,7 +213,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
     ko: [
       {
         heading: "1. 처리하는 정보",
-        content: "하루 기록: 날짜, 선택한 기분, 표시한 활동, 한 줄 메모. 로그인하지 않으면 이 기록은 기기에만 저장되며 회사 서버로 보내지 않습니다.\n로그인 정보(선택): Google 또는 Apple로 로그인하면 이메일 주소, 이름, 프로필 사진 주소, 사용자 식별자를 처리하고, 하루 기록을 계정에 백업합니다. Apple 로그인에서 이메일을 가리면 가린 주소만 받습니다.\n자동으로 생성되는 정보: 기기 모델, OS 버전, 앱 사용 기록, 오류 기록, 앱 설치 식별자. 추적을 허용한 경우 광고 식별자(IDFA)도 처리됩니다.\n앱은 생년월일, 위치, 연락처, 사진을 수집하지 않습니다.",
+        content: "하루 기록: 날짜, 선택한 기분, 표시한 활동, 한 줄 메모. 로그인하지 않으면 이 기록은 기기에만 저장되며 회사 서버로 보내지 않습니다.\n로그인 정보(선택): Google 또는 Apple로 로그인하면 이메일 주소, 이름, 프로필 사진 주소, 사용자 식별자를 처리하고, 하루 기록을 계정에 백업합니다. Apple 로그인에서 이메일을 가리면 가린 주소만 받습니다.\n자동으로 생성되는 정보: 기기 모델, OS 버전, 앱 사용 기록, 오류 기록, 앱 설치 식별자. 추적을 허용한 경우 광고 식별자(IDFA)도 처리됩니다.\n광고를 표시할 때 AdMob이 IP 주소로 대략적인 위치(국가나 도시 수준)를 추정할 수 있습니다.\n앱은 생년월일, 연락처, 사진을 수집하지 않고 기기의 위치 권한을 요청하지 않습니다.",
       },
       {
         heading: "2. 이용 목적",
@@ -243,7 +243,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
     en: [
       {
         heading: "1. Information we process",
-        content: "Daily records: the date, the mood you choose, the activities you mark, and your short note. If you do not sign in, these records stay on your device and are not sent to our servers.\nSign-in information (optional): if you sign in with Google or Apple, we process your email address, name, profile photo address, and user identifier, and back up your daily records to your account. If you hide your email with Apple, we receive only the hidden address.\nInformation created automatically: device model, OS version, app usage, crash records, and an app installation identifier. If you allow tracking, the advertising identifier (IDFA) is processed too.\nThe app does not collect your birth date, location, contacts, or photos.",
+        content: "Daily records: the date, the mood you choose, the activities you mark, and your short note. If you do not sign in, these records stay on your device and are not sent to our servers.\nSign-in information (optional): if you sign in with Google or Apple, we process your email address, name, profile photo address, and user identifier, and back up your daily records to your account. If you hide your email with Apple, we receive only the hidden address.\nInformation created automatically: device model, OS version, app usage, crash records, and an app installation identifier. If you allow tracking, the advertising identifier (IDFA) is processed too.\nWhen showing ads, AdMob may estimate your general location, such as country or city, from the IP address.\nThe app does not collect your birth date, contacts, or photos, and does not ask for location permission.",
       },
       {
         heading: "2. How we use it",
@@ -273,7 +273,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
     zh: [
       {
         heading: "1. 我们处理的信息",
-        content: "每日记录：日期、所选心情、标记的活动和简短备注。未登录时，这些记录只保存在设备上，不会发送到我们的服务器。\n登录信息（可选）：使用 Google 或 Apple 登录时，我们会处理电子邮件地址、姓名、头像地址和用户标识符，并将每日记录备份到账号。若通过 Apple 隐藏邮箱，我们只会收到隐藏后的地址。\n自动生成的信息：设备型号、系统版本、应用使用情况、崩溃记录和应用安装标识符。如果您允许跟踪，还会处理广告标识符（IDFA）。\n本应用不收集出生日期、位置、通讯录或照片。",
+        content: "每日记录：日期、所选心情、标记的活动和简短备注。未登录时，这些记录只保存在设备上，不会发送到我们的服务器。\n登录信息（可选）：使用 Google 或 Apple 登录时，我们会处理电子邮件地址、姓名、头像地址和用户标识符，并将每日记录备份到账号。若通过 Apple 隐藏邮箱，我们只会收到隐藏后的地址。\n自动生成的信息：设备型号、系统版本、应用使用情况、崩溃记录和应用安装标识符。如果您允许跟踪，还会处理广告标识符（IDFA）。\n展示广告时，AdMob 可能根据 IP 地址推测您的大致位置（如国家或城市）。\n本应用不收集出生日期、通讯录或照片，也不会请求位置权限。",
       },
       {
         heading: "2. 使用目的",
@@ -303,7 +303,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
     ja: [
       {
         heading: "1. 取り扱う情報",
-        content: "毎日の記録：日付、選んだ気分、印をつけた過ごし方、ひとことメモ。ログインしない場合、記録は端末にのみ保存され、当社のサーバーには送信されません。\nログイン情報（任意）：GoogleまたはAppleでログインすると、メールアドレス、名前、プロフィール写真のアドレス、ユーザー識別子を取り扱い、毎日の記録をアカウントにバックアップします。Appleでメールを非公開にした場合は、非公開用のアドレスのみを受け取ります。\n自動的に生成される情報：端末の機種、OSのバージョン、アプリの利用状況、クラッシュ記録、アプリのインストール識別子。トラッキングを許可した場合は広告識別子（IDFA）も取り扱います。\n生年月日、位置情報、連絡先、写真は収集しません。",
+        content: "毎日の記録：日付、選んだ気分、印をつけた過ごし方、ひとことメモ。ログインしない場合、記録は端末にのみ保存され、当社のサーバーには送信されません。\nログイン情報（任意）：GoogleまたはAppleでログインすると、メールアドレス、名前、プロフィール写真のアドレス、ユーザー識別子を取り扱い、毎日の記録をアカウントにバックアップします。Appleでメールを非公開にした場合は、非公開用のアドレスのみを受け取ります。\n自動的に生成される情報：端末の機種、OSのバージョン、アプリの利用状況、クラッシュ記録、アプリのインストール識別子。トラッキングを許可した場合は広告識別子（IDFA）も取り扱います。\n広告を表示する際、AdMobがIPアドレスからおおよその位置（国や都市など）を推定する場合があります。\n生年月日、連絡先、写真は収集せず、位置情報の許可も求めません。",
       },
       {
         heading: "2. 利用目的",
