@@ -53,7 +53,7 @@ const chipCount = (id: string) => {
   return cls === 'tile-hero' ? 5 : cls === 'tile-sm' ? 2 : 3;
 };
 const ungyeolShot = localizedShots(apps.find((app) => app.id === 'ungyeol')!)[0];
-const floatingIcons = apps.map((app) => app.iconUrl);
+const floatingIcons = apps.filter((app) => bentoOrder.includes(app.id)).map((app) => app.iconUrl);
 ---
 
 <!-- Hero -->

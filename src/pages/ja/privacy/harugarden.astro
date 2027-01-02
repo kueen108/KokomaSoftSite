@@ -1,0 +1,18 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import PrivacyPolicy from '../../../components/PrivacyPolicy.astro';
+import { privacyAlternates, privacyDescription, privacyTitle } from '../../../lib/seo';
+
+const appId = 'harugarden';
+const appName = 'Haru Garden';
+---
+<Layout
+  lang="ja"
+  title={privacyTitle(appName, 'ja')}
+  description={privacyDescription(appName, 'ja')}
+  canonicalPath="/ja/privacy/harugarden/"
+  alternates={privacyAlternates(appId)}
+  xDefaultPath="/ko/privacy/harugarden/"
+>
+  <PrivacyPolicy lang="ja" appName={appName} appId={appId} />
+</Layout>

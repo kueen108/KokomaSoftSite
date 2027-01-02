@@ -36,6 +36,7 @@ const appDisplayOrder: Record<string, number> = {
   smartbap: 6,
   checkme: 7,
   glowup: 8,
+  harugarden: 9,
 };
 
 const smartBapScreenshots = [
@@ -604,6 +605,48 @@ export const apps: AppInfo[] = [
     operatingSystem: 'iOS, iPadOS, Android',
     googlePlayUrl: 'https://play.google.com/store/apps/details?id=com.kokomasoft.smartbap',
     appStoreUrl: 'https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%B0%A5/id6752108069',
+  },
+  {
+    id: 'harugarden',
+    iconUrl: '/app-icons/harugarden.png',
+    name: {
+      ko: "하루꽃밭",
+      en: "Haru Garden",
+      zh: "Haru Garden",
+      ja: "Haru Garden",
+    },
+    tagline: {
+      ko: "기분을 한 번 누르면 오늘의 꽃이 피고, 하루하루가 꽃밭으로 남는 기록 앱입니다.",
+      en: "Tap how your day felt, watch a flower open, and keep your days as a garden.",
+      zh: "轻点今天的心情，就会开出一朵花，把每一天留成一座花园。",
+      ja: "気分を一度タップすると今日の花が咲き、毎日が花畑として残る記録アプリです。",
+    },
+    description: {
+      ko: "하루꽃밭은 하루의 기분을 한 번 눌러 기록하면 그달에 피는 꽃이 피어나는 앱입니다. 달력이 꽃밭으로 채워지고, 쌓인 기록에서 어떤 날에 잘 지냈는지 볼 수 있습니다. 로그인 없이 모든 기능을 쓸 수 있습니다.",
+      en: "Haru Garden turns a one-tap mood record into a flower that blooms in that month. Your calendar fills up like a garden, and your records show which days went well. Every feature works without signing in.",
+      zh: "在 Haru Garden 中轻点一下记录心情，就会开出当月的花。日历会渐渐变成花园，积累的记录也会告诉你哪些日子过得更好。无需登录即可使用全部功能。",
+      ja: "Haru Gardenは、気分を一度タップして記録すると、その月に咲く花が開くアプリです。カレンダーが花畑になり、たまった記録からどんな日に調子がよかったかがわかります。ログインなしですべての機能を使えます。",
+    },
+    features: {
+      ko: ["다섯 가지 기분 중 하나를 누르면 바로 저장되는 하루 기록", "계절마다 다른 꽃 12종이 피는 월별 꽃밭 달력", "일, 사람, 쉼, 운동, 배움, 바깥 표시와 한 줄 메모", "내 기록에서 찾은 요일과 활동별 기분 차이", "하루나 한 달을 메모 없이 그림으로 공유"],
+      en: ["One tap on five moods saves your day", "A monthly garden calendar with 12 flowers that follow the seasons", "Mark work, people, rest, exercise, learning, or outdoors, and add a short note", "See how your mood differs by weekday and activity", "Share a day or a month as a picture, without your note"],
+      zh: ["五种心情轻点一下即可保存当天记录", "随季节开放 12 种花的月历花园", "标记工作、相处、休息、运动、学习、户外，并写一句备注", "从记录中查看不同星期和活动的心情差异", "把一天或一个月分享成图片，不含备注"],
+      ja: ["5つの気分から1つタップするだけで一日を記録", "季節ごとに12種類の花が咲く月間カレンダー", "仕事、人、休み、運動、学び、外出の印とひとことメモ", "曜日や過ごし方による気分の違いを自分の記録から確認", "一日や一か月を、メモを含めずに画像で共有"],
+    },
+    recommendedFor: {
+      ko: ["일기를 쓰고 싶지만 길게 쓰기 어려운 사용자", "기분의 흐름을 한눈에 보고 싶은 사용자", "계정 없이 기기에만 기록을 남기고 싶은 사용자"],
+      en: ["People who want a journal but not long writing", "Anyone who wants to see their moods at a glance", "People who prefer records that stay on the device without an account"],
+      zh: ["想写日记但不想写太长的用户", "想一眼看到心情变化的用户", "希望无需账号、只把记录留在设备上的用户"],
+      ja: ["日記を書きたいけれど長い文章は苦手な方", "気分の流れをひと目で見たい方", "アカウントなしで端末だけに記録を残したい方"],
+    },
+    supportNote: {
+      ko: "로그인하지 않으면 기록은 기기에만 저장됩니다. Google 또는 Apple로 로그인하면 계정에 백업되고, 앱의 내 정보에서 언제든 계정과 기록을 삭제할 수 있습니다. 하루꽃밭은 의료나 심리 상담을 제공하지 않습니다.",
+      en: "Without signing in, your records stay on your device. If you sign in with Google or Apple, they are backed up to your account, and you can delete the account and records from Profile at any time. Haru Garden does not provide medical or psychological advice.",
+      zh: "未登录时，记录只保存在设备上。使用 Google 或 Apple 登录后，记录会备份到账号，可随时在应用的个人页面删除账号和记录。Haru Garden 不提供医疗或心理咨询。",
+      ja: "ログインしない場合、記録は端末にのみ保存されます。GoogleまたはAppleでログインするとアカウントにバックアップされ、アプリのプロフィールからいつでもアカウントと記録を削除できます。Haru Gardenは医療や心理相談を提供するものではありません。",
+    },
+    category: 'lifestyle',
+    operatingSystem: 'iOS',
   },
   {
     id: 'ungyeol',
