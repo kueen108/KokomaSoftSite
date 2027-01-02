@@ -465,11 +465,11 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 원격 AI 분석',
-        content: '출시 빌드에서 원격 AI 분석이 활성화된 경우, 사용자가 음식 사진 분석 또는 식단 브리핑 기능을 사용할 때 음식 사진 또는 사진 분석에 필요한 이미지 데이터, 식단 기록과 영양 요약, 개인화 브리핑에 필요한 신체 프로필 일부가 Cloudflare Worker와 AI 제공자에게 전송될 수 있습니다. 물 섭취량, 날짜별 체중 기록, 끼니 알림 시간은 전송하지 않습니다. 다만 체중 기록으로 개인화 설정의 몸무게가 갱신되면 그 값이 신체 프로필과 목표 칼로리에 반영되어 위 항목에 포함될 수 있습니다. OpenAI API Key는 앱에 포함하지 않으며, 서버 측 Secret으로 관리합니다.',
+        content: '스마트밥 2.0부터는 AI 분석을 처음 사용할 때 보내는 정보, 받는 곳, 목적을 앱 화면에서 알리고 동의를 받습니다. 동의하기 전에는 아래 정보를 전송하지 않습니다. 동의하지 않아도 직접 입력, 통계, 기기에서 계산하는 브리핑을 사용할 수 있으며, 설정의 "AI 분석"에서 언제든 동의를 철회할 수 있습니다. 철회하면 그 이후의 전송이 중단됩니다. 동의한 경우 사용자가 음식 사진 분석 또는 식단 브리핑 기능을 사용할 때 분석할 음식 사진, 최근 7일의 식사 기록(음식명, 섭취량, 칼로리, 영양 성분)과 메모 및 이를 요약한 값, 개인화 브리핑에 필요한 신체 프로필 일부(성별, 나이, 활동량, 체중 목표, 목표 칼로리)가 개발자의 Cloudflare Worker 서버를 거쳐 AI 제공자인 OpenAI에 전송됩니다. 키와 몸무게 수치, 물 섭취량, 날짜별 체중 기록, 끼니 알림 시간은 전송하지 않습니다. 다만 체중 기록으로 개인화 설정의 몸무게가 갱신되면 추정 목표 칼로리에 반영될 수 있습니다. OpenAI API Key는 앱에 포함하지 않으며, 서버 측 Secret으로 관리합니다. AI 분석과 별개로, Android 앱에서 음식을 검색했는데 기기 안의 음식 데이터베이스에 결과가 없으면 입력한 검색어가 개발자의 Cloudflare 서버로 전송됩니다. AI 사진 분석에 동의한 경우에는 사진에서 찾은 음식 이름도 같은 서버로 전송될 수 있습니다. 이 정보는 음식 데이터베이스 검색에만 사용하며 OpenAI로는 보내지 않습니다.',
       },
       {
         heading: '4. 제3자 서비스',
-        content: '원격 AI 분석이 활성화된 경우 AI 분석 처리를 위해 Cloudflare Worker와 AI 제공자가 데이터를 처리할 수 있습니다. 광고 표시를 위해 Google Mobile Ads SDK와 Google LLC가 광고 관련 데이터를 처리할 수 있습니다. 스마트밥은 현재 앱 코드에 외부 Analytics SDK나 계정 인증 서비스를 포함하지 않습니다.',
+        content: '사용자가 AI 분석에 동의한 경우, 분석 처리를 위해 Cloudflare(서버)와 OpenAI(AI 분석)가 데이터를 처리합니다. 광고 표시를 위해 Google Mobile Ads SDK와 Google LLC가 광고 관련 데이터를 처리할 수 있습니다. 스마트밥은 현재 앱 코드에 외부 Analytics SDK나 계정 인증 서비스를 포함하지 않습니다.',
       },
       {
         heading: '5. 보관 및 삭제',
@@ -499,11 +499,11 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. Remote AI Analysis',
-        content: 'If remote AI analysis is enabled in the release build, food photos or image data needed for photo analysis, meal records and nutrition summaries, and selected body profile context needed for personalized briefings may be sent to a Cloudflare Worker and an AI provider when you use food photo analysis or diet briefing features. Water intake, weight records by date, and meal reminder times are not sent. However, if a weight record updates the weight in your personalization settings, that value may be reflected in the body profile context and calorie target described above. The OpenAI API key is not included in the app and is managed as a server-side secret.',
+        content: 'Starting with SmartBap 2.0, before AI analysis is used for the first time, the app shows what is sent, who receives it, and why, and asks for your permission. The information below is not sent before you agree. If you decline, you can still log meals by hand and use statistics and the briefing calculated on your device. You can withdraw permission at any time under "AI analysis" in Settings, which stops any further sending. If you agree, when you use food photo analysis or diet briefing features, the food photos you choose to analyze, the last 7 days of meal records (food names, amounts, calories, and nutrients) and notes with a summary of them, and the part of your body profile needed for personalized briefings (sex, age, activity level, weight goal, and calorie goal) are sent through the developer\'s Cloudflare Worker server to OpenAI, the AI provider. Height and weight values, water intake, weight records by date, and meal reminder times are not sent. However, if a weight record updates the weight in your personalization settings, it may be reflected in your estimated calorie goal. The OpenAI API key is not included in the app and is managed as a server-side secret. Separately from AI analysis, when a food search in the Android app finds no result in the food database on the device, the search text is sent to the developer\'s Cloudflare server. If the user has agreed to AI photo analysis, food names found in a photo may also be sent to the same server. This information is used only to search the food database and is not sent to OpenAI.',
       },
       {
         heading: '4. Third-Party Services',
-        content: 'When remote AI analysis is enabled, Cloudflare Worker and the AI provider may process data to provide the analysis. Google Mobile Ads SDK and Google LLC may process ad-related data to display ads. SmartBap currently does not include external analytics SDKs or account authentication services in the app code.',
+        content: 'If you have agreed to AI analysis, Cloudflare (server) and OpenAI (AI analysis) process data to provide it. Google Mobile Ads SDK and Google LLC may process ad-related data to display ads. SmartBap currently does not include external analytics SDKs or account authentication services in the app code.',
       },
       {
         heading: '5. Retention and Deletion',
@@ -533,11 +533,11 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 遠端 AI 分析',
-        content: '如果發行版本啟用遠端 AI 分析，當你使用食物照片分析或飲食簡報功能時，食物照片或照片分析所需的影像資料、飲食紀錄與營養摘要，以及個人化簡報所需的部分身體資料，可能會傳送至 Cloudflare Worker 與 AI 提供者。飲水量、各日期的體重紀錄與用餐提醒時間不會傳送。但若體重紀錄更新了個人化設定中的體重，該數值可能會反映在上述身體資料與目標熱量中。OpenAI API Key 不會包含在 App 內，而是作為伺服器端 Secret 管理。',
+        content: '自智慧餐盤 2.0 起，首次使用 AI 分析前，App 會在畫面上說明傳送的資訊、接收方與目的，並徵求你的同意。在你同意之前，不會傳送下列資訊。即使不同意，你仍可使用手動輸入、統計以及在裝置上計算的簡報，並可隨時在設定的「AI 分析」中撤回同意。撤回後，將停止後續傳送。若你同意，當你使用食物照片分析或飲食簡報功能時，要分析的食物照片、最近 7 天的飲食紀錄（食物名稱、攝取量、熱量、營養成分）與備註及其摘要，以及個人化簡報所需的部分身體資料（性別、年齡、活動量、體重目標、目標熱量），會經由開發者的 Cloudflare Worker 伺服器傳送至 AI 提供者 OpenAI。身高與體重數值、飲水量、各日期的體重紀錄與用餐提醒時間不會傳送。但若體重紀錄更新了個人化設定中的體重，可能會反映在推估目標熱量中。OpenAI API Key 不會包含在 App 內，而是作為伺服器端 Secret 管理。與 AI 分析無關，在 Android 應用程式中搜尋食物時，若裝置內的食物資料庫沒有結果，輸入的搜尋詞會傳送至開發者的 Cloudflare 伺服器。若已同意 AI 照片分析，從照片中辨識出的食物名稱也可能傳送至同一伺服器。這些資訊僅用於搜尋食物資料庫，不會傳送給 OpenAI。',
       },
       {
         heading: '4. 第三方服務',
-        content: '啟用遠端 AI 分析時，Cloudflare Worker 與 AI 提供者可能會為提供分析功能而處理資料。為了顯示廣告，Google Mobile Ads SDK 與 Google LLC 可能會處理廣告相關資料。智慧餐盤目前的 App 程式碼不包含外部 Analytics SDK 或帳號驗證服務。',
+        content: '若你已同意 AI 分析，Cloudflare（伺服器）與 OpenAI（AI 分析）會為提供分析功能而處理資料。為了顯示廣告，Google Mobile Ads SDK 與 Google LLC 可能會處理廣告相關資料。智慧餐盤目前的 App 程式碼不包含外部 Analytics SDK 或帳號驗證服務。',
       },
       {
         heading: '5. 保存與刪除',
@@ -567,11 +567,11 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. リモートAI分析',
-        content: 'リリースビルドでリモートAI分析が有効な場合、食事写真分析または食事ブリーフィング機能の利用時に、食事写真または写真分析に必要な画像データ、食事記録と栄養サマリー、パーソナライズされたブリーフィングに必要な身体プロフィールの一部が Cloudflare Worker と AI 提供者へ送信される場合があります。水分摂取量、日付ごとの体重記録、食事リマインダーの時刻は送信されません。ただし、体重記録によってパーソナライズ設定の体重が更新された場合、その値が上記の身体プロフィールと目標カロリーに反映されることがあります。OpenAI API Key はアプリに含まれず、サーバー側 Secret として管理されます。',
+        content: 'スマートごはん 2.0 以降では、AI分析を初めて使用する前に、送信する情報、送信先、目的をアプリの画面で説明し、同意を求めます。同意する前に、以下の情報が送信されることはありません。同意しない場合も、手動入力、統計、端末内で計算するブリーフィングを利用できます。同意は設定の「AI分析」からいつでも撤回でき、撤回すると以後の送信は停止されます。同意した場合、食事写真分析または食事ブリーフィング機能の利用時に、分析する食事写真、直近7日間の食事記録（食品名、摂取量、カロリー、栄養成分）とメモおよびその要約、パーソナライズされたブリーフィングに必要な身体プロフィールの一部（性別、年齢、活動量、体重の目標、目標カロリー）が、開発者の Cloudflare Worker サーバーを経由して AI 提供者である OpenAI へ送信されます。身長と体重の数値、水分摂取量、日付ごとの体重記録、食事リマインダーの時刻は送信されません。ただし、体重記録によってパーソナライズ設定の体重が更新された場合、推定目標カロリーに反映されることがあります。OpenAI API Key はアプリに含まれず、サーバー側 Secret として管理されます。AI分析とは別に、Androidアプリで食品を検索し、端末内の食品データベースに結果がない場合、入力した検索語は開発者のCloudflareサーバーに送信されます。AI写真分析に同意した場合は、写真から見つかった食品名も同じサーバーに送信されることがあります。この情報は食品データベースの検索にのみ使用し、OpenAIには送信しません。',
       },
       {
         heading: '4. 第三者サービス',
-        content: 'リモートAI分析が有効な場合、分析機能を提供するために Cloudflare Worker と AI 提供者がデータを処理することがあります。広告表示のため、Google Mobile Ads SDK と Google LLC が広告関連データを処理する場合があります。スマートごはんの現在のアプリコードには、外部 Analytics SDK やアカウント認証サービスは含まれていません。',
+        content: 'ユーザーがAI分析に同意した場合、分析機能を提供するために Cloudflare（サーバー）と OpenAI（AI分析）がデータを処理します。広告表示のため、Google Mobile Ads SDK と Google LLC が広告関連データを処理する場合があります。スマートごはんの現在のアプリコードには、外部 Analytics SDK やアカウント認証サービスは含まれていません。',
       },
       {
         heading: '5. 保持と削除',
