@@ -343,7 +343,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 사진 분석과 원격 AI 처리',
-        content: '사용자가 분석을 요청하면 앱은 네트워크와 AI 처리 비용을 줄이기 위해 사진을 적절한 크기로 리사이즈·압축하고 가능한 경우 메타데이터를 제거한 뒤 Cloudflare Worker로 전송합니다. Worker는 OpenAI 또는 호환 가능한 멀티모달 모델 제공자에게 분석 요청을 전달할 수 있습니다. API 키는 앱에 포함되지 않고 서버 측 Secret으로 관리됩니다.',
+        content: '1.3.0 버전부터 점수는 기기에서 계산되며, 사진은 사용자가 앱에서 AI 코멘트를 허용한 경우에만 전송됩니다. 이 기능은 기본으로 꺼져 있고 메뉴에서 언제든지 끌 수 있습니다. 허용한 경우 앱은 네트워크와 AI 처리 비용을 줄이기 위해 사진을 적절한 크기로 리사이즈·압축하고 가능한 경우 메타데이터를 제거한 뒤 Cloudflare Worker로 전송합니다. Worker는 OpenAI 또는 호환 가능한 멀티모달 모델 제공자에게 분석 요청을 전달할 수 있습니다. API 키는 앱에 포함되지 않고 서버 측 Secret으로 관리됩니다. Cloudflare와 AI 제공자는 요청을 제한된 기간 동안 보관할 수 있습니다.',
       },
       {
         heading: '4. 로컬 저장과 삭제',
@@ -361,6 +361,10 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
         heading: '7. 보안, 아동 및 변경',
         content: '원격 분석이 사용되는 경우 네트워크 전송은 HTTPS를 사용합니다. CheckMe는 아동을 대상으로 하지 않으며, 미성년자의 사진 사용은 보호자의 동의와 지도가 필요합니다. 앱 기능, 데이터 처리 방식, 외부 서비스 사용이 변경되면 본 방침을 업데이트합니다.',
       },
+      {
+        heading: '8. CheckMe Plus 구매와 이전 버전',
+        content: 'CheckMe Plus는 Google Play를 통해 판매됩니다. 결제는 Google이 처리하며, 앱은 구매가 유효한지만 확인하고 카드 정보를 받지 않습니다. 1.3.0 이전 버전은 익명 Firebase 사용자 ID를 만들고 랭킹을 위해 점수 전송을 시도했으나, 1.3.0부터는 둘 다 하지 않습니다. 이전 데이터의 삭제를 원하면 kokomasoft@gmail.com으로 요청할 수 있습니다.',
+      },
     ],
     en: [
       {
@@ -373,7 +377,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. Photo Analysis and Remote AI Processing',
-        content: 'When you request analysis, the app resizes and compresses the photo to an appropriate size and, where possible, removes metadata to reduce network and AI processing cost before sending it to a Cloudflare Worker. The Worker may forward the analysis request to OpenAI or a compatible multimodal model provider. API keys are not included in the app and are managed as server-side secrets.',
+        content: 'Since version 1.3.0, scores are calculated on your device, and a photo is sent only if you allow the AI comment in the app. This feature is off by default, and you can turn it off at any time in the menu. When it is allowed, the app resizes and compresses the photo to an appropriate size and, where possible, removes metadata to reduce network and AI processing cost before sending it to a Cloudflare Worker. The Worker may forward the analysis request to OpenAI or a compatible multimodal model provider. API keys are not included in the app and are managed as server-side secrets. Cloudflare and the AI provider may keep the request for a limited time.',
       },
       {
         heading: '4. Local Storage and Deletion',
@@ -391,6 +395,10 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
         heading: '7. Security, Children, and Changes',
         content: 'When remote analysis is used, network transmission uses HTTPS. CheckMe is not directed to children, and photos of minors should be used only with guardian consent and guidance. This policy will be updated if app features, data handling, or external service usage changes.',
       },
+      {
+        heading: '8. CheckMe Plus Purchases and Earlier Versions',
+        content: 'CheckMe Plus is sold through Google Play. Google handles the payment, and the app only checks whether the purchase is active and does not receive card details. Versions before 1.3.0 created an anonymous Firebase user ID and tried to send scores for a ranking. Version 1.3.0 and later do neither. To ask for deletion of earlier data, write to kokomasoft@gmail.com.',
+      },
     ],
     zh: [
       {
@@ -403,7 +411,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 照片分析与远程 AI 处理',
-        content: '当你请求分析时，应用会将照片调整到合适大小并压缩，并在可能的情况下移除元数据，以降低网络和 AI 处理成本，然后发送到 Cloudflare Worker。Worker 可能会将分析请求转发给 OpenAI 或兼容的多模态模型提供方。API 密钥不会包含在应用内，而是作为服务器端 Secret 管理。',
+        content: '自 1.3.0 版本起，分数在设备上计算，只有当你在应用内允许 AI 评论时才会发送照片。该功能默认关闭，你可以随时在菜单中关闭。允许后，应用会将照片调整到合适大小并压缩，并在可能的情况下移除元数据，以降低网络和 AI 处理成本，然后发送到 Cloudflare Worker。Worker 可能会将分析请求转发给 OpenAI 或兼容的多模态模型提供方。API 密钥不会包含在应用内，而是作为服务器端 Secret 管理。Cloudflare 和 AI 提供方可能会在有限时间内保留请求。',
       },
       {
         heading: '4. 本地保存与删除',
@@ -421,6 +429,10 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
         heading: '7. 安全、儿童与变更',
         content: '使用远程分析时，网络传输会使用 HTTPS。CheckMe 并非面向儿童；未成年人照片应仅在监护人同意和指导下使用。如应用功能、数据处理方式或外部服务使用发生变化，本政策将更新。',
       },
+      {
+        heading: '8. CheckMe Plus 购买与早期版本',
+        content: 'CheckMe Plus 通过 Google Play 销售。付款由 Google 处理，应用仅检查购买是否有效，不会接收银行卡信息。1.3.0 之前的版本会创建匿名 Firebase 用户 ID，并尝试为排行榜发送分数；1.3.0 及之后的版本不再进行这两项操作。如需删除早期数据，请联系 kokomasoft@gmail.com。',
+      },
     ],
     ja: [
       {
@@ -433,7 +445,7 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       },
       {
         heading: '3. 写真分析とリモート AI 処理',
-        content: 'ユーザーが分析を依頼すると、アプリはネットワークと AI 処理コストを抑えるため写真を適切なサイズにリサイズ・圧縮し、可能な場合はメタデータを削除してから Cloudflare Worker に送信します。Worker は OpenAI または互換性のあるマルチモーダルモデル提供者へ分析リクエストを転送する場合があります。API キーはアプリに含まれず、サーバー側 Secret として管理されます。',
+        content: 'バージョン 1.3.0 以降、スコアは端末上で計算され、写真はユーザーがアプリ内で AI コメントを許可した場合にのみ送信されます。この機能は初期状態でオフになっており、メニューからいつでもオフにできます。許可した場合、アプリはネットワークと AI 処理コストを抑えるため写真を適切なサイズにリサイズ・圧縮し、可能な場合はメタデータを削除してから Cloudflare Worker に送信します。Worker は OpenAI または互換性のあるマルチモーダルモデル提供者へ分析リクエストを転送する場合があります。API キーはアプリに含まれず、サーバー側 Secret として管理されます。Cloudflare と AI 提供者は、リクエストを限られた期間保持する場合があります。',
       },
       {
         heading: '4. ローカル保存と削除',
@@ -450,6 +462,10 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
       {
         heading: '7. セキュリティ、子ども、変更',
         content: 'リモート分析が使用される場合、ネットワーク通信には HTTPS を使用します。CheckMe は子どもを対象としておらず、未成年者の写真は保護者の同意と指導のもとで使用してください。アプリ機能、データ処理方法、外部サービスの利用状況に変更がある場合、本ポリシーを更新します。',
+      },
+      {
+        heading: '8. CheckMe Plus の購入と以前のバージョン',
+        content: 'CheckMe Plus は Google Play を通じて販売されます。支払いは Google が処理し、アプリは購入が有効かどうかのみを確認し、カード情報は受け取りません。1.3.0 より前のバージョンは匿名の Firebase ユーザー ID を作成し、ランキングのためにスコアの送信を試みていましたが、1.3.0 以降はどちらも行いません。以前のデータの削除を希望する場合は、kokomasoft@gmail.com までご連絡ください。',
       },
     ],
   },
@@ -967,10 +983,10 @@ export const appPrivacyLastUpdated: Partial<Record<string, Record<Lang, string>>
     ja: '最終更新日：2027年1月2日',
   },
   checkme: {
-    ko: '최종 수정일: 2026년 6월 9일',
-    en: 'Last updated: June 9, 2026',
-    zh: '最后更新：2026年6月9日',
-    ja: '最終更新日：2026年6月9日',
+    ko: '최종 수정일: 2027년 1월 2일',
+    en: 'Last updated: January 2, 2027',
+    zh: '最后更新：2027年1月2日',
+    ja: '最終更新日：2027年1月2日',
   },
   glowup: {
     ko: '최종 수정일: 2026년 6월 22일',
