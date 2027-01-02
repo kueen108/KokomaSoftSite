@@ -209,6 +209,128 @@ export const appPrivacySections: Partial<Record<string, Record<Lang, { heading: 
 };
 
 export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { heading: string; content: string }[]>>> = {
+  harugarden: {
+    ko: [
+      {
+        heading: "1. 처리하는 정보",
+        content: "하루 기록: 날짜, 선택한 기분, 표시한 활동, 한 줄 메모. 로그인하지 않으면 이 기록은 기기에만 저장되며 회사 서버로 보내지 않습니다.\n로그인 정보(선택): Google 또는 Apple로 로그인하면 이메일 주소, 이름, 프로필 사진 주소, 사용자 식별자를 처리하고, 하루 기록을 계정에 백업합니다. Apple 로그인에서 이메일을 가리면 가린 주소만 받습니다.\n자동으로 생성되는 정보: 기기 모델, OS 버전, 앱 사용 기록, 오류 기록, 앱 설치 식별자. 추적을 허용한 경우 광고 식별자(IDFA)도 처리됩니다.\n광고를 표시할 때 AdMob이 IP 주소로 대략적인 위치(국가나 도시 수준)를 추정할 수 있습니다.\n앱은 생년월일, 연락처, 사진을 수집하지 않고 기기의 위치 권한을 요청하지 않습니다.",
+      },
+      {
+        heading: "2. 이용 목적",
+        content: "하루 기록은 꽃밭과 기록 요약을 보여 주고, 로그인한 경우 백업하고 복원하는 데만 사용합니다. 기분, 활동, 메모는 광고에 사용하지 않습니다.\n자동으로 생성되는 정보는 사용 통계, 오류 해결, 광고 표시와 성과 측정에 사용합니다.",
+      },
+      {
+        heading: "3. 함께 이용하는 서비스",
+        content: "Google Firebase: 로그인, 기록 백업, 사용 통계, 오류 기록, 원격 설정.\nGoogle AdMob: 광고 표시와 측정. 추적을 허용하지 않아도 모든 기능을 쓸 수 있으며, 그 경우 맞춤형이 아닌 광고가 나옵니다.\nApple, Google: 선택한 로그인 처리.\n이 서비스들은 이용자의 국가 밖에 있는 서버에서 정보를 처리할 수 있으며, 각 회사의 개인정보처리방침이 함께 적용됩니다. 회사는 이 밖의 제3자에게 개인정보를 판매하거나 제공하지 않습니다. 법령에 따른 요청이 있는 경우는 예외입니다.",
+      },
+      {
+        heading: "4. 보관과 삭제",
+        content: "로그인하지 않은 기록은 앱에서 지우거나 앱을 삭제할 때까지 기기에 남습니다. 내 정보에서 내 데이터 삭제를 누르면 모두 지워집니다.\n로그인한 기록은 계정을 삭제할 때까지 보관합니다. 내 정보에서 계정 삭제를 누르면 계정과 서버, 기기의 기록이 지워집니다. 로그아웃만 하면 백업은 남습니다.\n같은 계정으로 KokomaSoft의 왕꽃선녀를 쓰는 경우 두 앱이 계정을 함께 쓰므로, 계정을 삭제하면 그 앱의 기록도 함께 지워집니다.\n앱을 쓸 수 없는 경우 아래 이메일로 삭제를 요청할 수 있습니다.",
+      },
+      {
+        heading: "5. 이용자의 권리",
+        content: "기록은 앱에서 언제든 보고 고치고 지울 수 있습니다. 추적 허용은 기기의 설정에서 바꿀 수 있습니다. 그 밖의 열람, 정정, 삭제 요청은 이메일로 받습니다.",
+      },
+      {
+        heading: "6. 아동의 개인정보",
+        content: "이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다.",
+      },
+      {
+        heading: "7. 방침의 변경",
+        content: "내용이 바뀌면 이 페이지에 새 내용과 수정일을 올립니다.",
+      },
+    ],
+    en: [
+      {
+        heading: "1. Information we process",
+        content: "Daily records: the date, the mood you choose, the activities you mark, and your short note. If you do not sign in, these records stay on your device and are not sent to our servers.\nSign-in information (optional): if you sign in with Google or Apple, we process your email address, name, profile photo address, and user identifier, and back up your daily records to your account. If you hide your email with Apple, we receive only the hidden address.\nInformation created automatically: device model, OS version, app usage, crash records, and an app installation identifier. If you allow tracking, the advertising identifier (IDFA) is processed too.\nWhen showing ads, AdMob may estimate your general location, such as country or city, from the IP address.\nThe app does not collect your birth date, contacts, or photos, and does not ask for location permission.",
+      },
+      {
+        heading: "2. How we use it",
+        content: "Daily records are used only to show your garden and summaries and, if you sign in, to back them up and restore them. Your moods, activities, and notes are not used for advertising.\nInformation created automatically is used for usage statistics, fixing errors, and showing and measuring ads.",
+      },
+      {
+        heading: "3. Services we use",
+        content: "Google Firebase: sign-in, backup, usage statistics, crash records, and remote settings.\nGoogle AdMob: showing and measuring ads. Every feature works if you do not allow tracking. You then see ads that are not personalized.\nApple and Google: the sign-in you choose.\nThese services may process information on servers outside your country, and their own privacy policies also apply. We do not sell or give personal information to other third parties, except where the law requires it.",
+      },
+      {
+        heading: "4. Retention and deletion",
+        content: "Records made without signing in stay on your device until you delete them or remove the app. Delete My Data in Profile erases all of them.\nRecords in an account are kept until you delete the account. Delete Account in Profile erases the account and the records on our server and your device. Signing out keeps the backup.\nIf you use the same account in Ungyeol by KokomaSoft, both apps share it, so deleting the account also deletes your records in that app.\nIf you cannot use the app, you can ask for deletion at the email address below.",
+      },
+      {
+        heading: "5. Your rights",
+        content: "You can view, change, and delete your records in the app at any time. You can change the tracking permission in your device settings. Send any other request for access, correction, or deletion by email.",
+      },
+      {
+        heading: "6. Children",
+        content: "The app is not directed to children under 14, and we do not knowingly collect their personal information.",
+      },
+      {
+        heading: "7. Changes",
+        content: "If this policy changes, we will post the new text and date on this page.",
+      },
+    ],
+    zh: [
+      {
+        heading: "1. 我们处理的信息",
+        content: "每日记录：日期、所选心情、标记的活动和简短备注。未登录时，这些记录只保存在设备上，不会发送到我们的服务器。\n登录信息（可选）：使用 Google 或 Apple 登录时，我们会处理电子邮件地址、姓名、头像地址和用户标识符，并将每日记录备份到账号。若通过 Apple 隐藏邮箱，我们只会收到隐藏后的地址。\n自动生成的信息：设备型号、系统版本、应用使用情况、崩溃记录和应用安装标识符。如果您允许跟踪，还会处理广告标识符（IDFA）。\n展示广告时，AdMob 可能根据 IP 地址推测您的大致位置（如国家或城市）。\n本应用不收集出生日期、通讯录或照片，也不会请求位置权限。",
+      },
+      {
+        heading: "2. 使用目的",
+        content: "每日记录仅用于显示花园和汇总，以及在登录后进行备份和恢复。心情、活动和备注不会用于广告。\n自动生成的信息用于使用统计、修复错误以及展示和衡量广告。",
+      },
+      {
+        heading: "3. 使用的服务",
+        content: "Google Firebase：登录、备份、使用统计、崩溃记录和远程设置。\nGoogle AdMob：展示和衡量广告。不允许跟踪也可以使用全部功能，此时显示非个性化广告。\nApple 与 Google：处理您选择的登录方式。\n这些服务可能在您所在国家以外的服务器上处理信息，并适用各自的隐私政策。除法律要求外，我们不会向其他第三方出售或提供个人信息。",
+      },
+      {
+        heading: "4. 保存与删除",
+        content: "未登录时的记录会保留在设备上，直到您删除记录或卸载应用。在个人页面选择删除我的数据即可全部清除。\n账号中的记录会保留到您删除账号为止。在个人页面选择删除账号，会清除账号以及服务器和设备上的记录。仅退出登录时备份会保留。\n如果您在 KokomaSoft 的 Ungyeol 中使用同一账号，两个应用共用该账号，删除账号也会删除该应用中的记录。\n如果无法使用应用，可通过下方邮箱申请删除。",
+      },
+      {
+        heading: "5. 您的权利",
+        content: "您可以随时在应用中查看、修改和删除记录，并可在设备设置中更改跟踪权限。其他查阅、更正或删除请求请通过电子邮件联系我们。",
+      },
+      {
+        heading: "6. 儿童",
+        content: "本应用不面向 14 岁以下儿童，我们也不会在知情的情况下收集其个人信息。",
+      },
+      {
+        heading: "7. 政策变更",
+        content: "如政策有变更，我们会在本页面公布新内容和日期。",
+      },
+    ],
+    ja: [
+      {
+        heading: "1. 取り扱う情報",
+        content: "毎日の記録：日付、選んだ気分、印をつけた過ごし方、ひとことメモ。ログインしない場合、記録は端末にのみ保存され、当社のサーバーには送信されません。\nログイン情報（任意）：GoogleまたはAppleでログインすると、メールアドレス、名前、プロフィール写真のアドレス、ユーザー識別子を取り扱い、毎日の記録をアカウントにバックアップします。Appleでメールを非公開にした場合は、非公開用のアドレスのみを受け取ります。\n自動的に生成される情報：端末の機種、OSのバージョン、アプリの利用状況、クラッシュ記録、アプリのインストール識別子。トラッキングを許可した場合は広告識別子（IDFA）も取り扱います。\n広告を表示する際、AdMobがIPアドレスからおおよその位置（国や都市など）を推定する場合があります。\n生年月日、連絡先、写真は収集せず、位置情報の許可も求めません。",
+      },
+      {
+        heading: "2. 利用目的",
+        content: "毎日の記録は、花畑とまとめの表示、ログインした場合のバックアップと復元にのみ利用します。気分、過ごし方、メモを広告に利用することはありません。\n自動的に生成される情報は、利用統計、エラーの修正、広告の表示と測定に利用します。",
+      },
+      {
+        heading: "3. 利用するサービス",
+        content: "Google Firebase：ログイン、バックアップ、利用統計、クラッシュ記録、リモート設定。\nGoogle AdMob：広告の表示と測定。トラッキングを許可しなくてもすべての機能を利用でき、その場合はパーソナライズされない広告が表示されます。\nApple、Google：選択したログインの処理。\nこれらのサービスは、お住まいの国以外のサーバーで情報を処理する場合があり、各社のプライバシーポリシーも適用されます。法令に基づく場合を除き、当社がその他の第三者に個人情報を販売または提供することはありません。",
+      },
+      {
+        heading: "4. 保管と削除",
+        content: "ログインせずに作った記録は、記録を消すかアプリを削除するまで端末に残ります。プロフィールのデータ削除ですべて消去できます。\nアカウントの記録は、アカウントを削除するまで保管します。プロフィールのアカウント削除で、アカウントと、サーバーおよび端末の記録が消去されます。ログアウトだけの場合、バックアップは残ります。\n同じアカウントでKokomaSoftのUngyeolを利用している場合、両方のアプリがアカウントを共有するため、削除するとそのアプリの記録も削除されます。\nアプリを使えない場合は、下記のメールアドレスで削除を依頼できます。",
+      },
+      {
+        heading: "5. 利用者の権利",
+        content: "記録はアプリでいつでも確認、変更、削除できます。トラッキングの許可は端末の設定で変更できます。その他の開示、訂正、削除の依頼はメールで受け付けます。",
+      },
+      {
+        heading: "6. 子どもの個人情報",
+        content: "本アプリは14歳未満の子どもを対象としておらず、14歳未満の子どもの個人情報を故意に収集することはありません。",
+      },
+      {
+        heading: "7. 変更",
+        content: "内容が変わる場合は、このページに新しい内容と日付を掲載します。",
+      },
+    ],
+  },
   checkme: {
     ko: [
       {
@@ -838,6 +960,12 @@ export const appPrivacySectionOverrides: Partial<Record<string, Record<Lang, { h
 };
 
 export const appPrivacyLastUpdated: Partial<Record<string, Record<Lang, string>>> = {
+  harugarden: {
+    ko: '최종 수정일: 2027년 1월 2일',
+    en: 'Last updated: January 2, 2027',
+    zh: '最后更新：2027年1月2日',
+    ja: '最終更新日：2027年1月2日',
+  },
   checkme: {
     ko: '최종 수정일: 2026년 6월 9일',
     en: 'Last updated: June 9, 2026',
